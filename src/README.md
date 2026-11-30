@@ -8,7 +8,6 @@ Search for text inside files across directories, with path filters and live cont
 
 To install the package from [PyPI](https://pypi.org/project/search_file_content/), follow the instructions below:
 
-
 ### With pip
 
 ```bash
@@ -20,6 +19,8 @@ Execute `which search-file-content` to see where it was installed, probably in `
 ### With pipx (recommended for desktop applications)
 
 ```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
 pipx install search_file_content
 ```
 

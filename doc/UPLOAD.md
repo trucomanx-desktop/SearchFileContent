@@ -5,7 +5,7 @@ Search for text inside files across directories, with path filters and live cont
 ## Upload to PYPI
 
 ```bash
-pip install --upgrade pkginfo twine packaging
+pip install --upgrade pkginfo twine packaging build
 
 cd src
 python -m build
